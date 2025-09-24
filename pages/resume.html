@@ -4,22 +4,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/facvicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/facvicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon/favicon-16x16.png">
+    <link rel="manifest" href="./assets/facvicon/site.webmanifest">
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
-    <!-- Favicon -->
-    <link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon/favicon-16x16.png">
-    <link rel="manifest" href="../assets/favicon/site.webmanifest">
+
+
     <title>Resume</title>
+    <style>
+        .feature {
+            width: 2.25rem;
+            height: 2.25rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .feature i {
+            font-size: 1.25rem;
+            line-height: 1;
+        }
+    </style>
 </head>
 
 <body>
     <!-- Navigation-->
     <nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
         <div class="container px-3 px-sm-5">
-            <a class="navbar-brand" href="index.html"><span class="fw-bolder text-primary">Shantanu |
+            <a class="navbar-brand" href="../index.html"><span class="fw-bolder text-primary">Shantanu |
                     Portfolio</span></a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
                 data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
@@ -34,6 +51,178 @@
             </div>
         </div>
     </nav>
+
+    <!-- page content -->
+    <div class="container px-5 my-5">
+        <div class="text-center mb-5">
+            <h1 class="display-5 fw-bolder mb-0">
+                <span class="text-gradient d-inline">Resume</span>
+            </h1>
+        </div>
+        <div class="row gx-5 justify-content-center">
+            <div class="col-lg-11 col-xl-9 col-xxl-8">
+                <section>
+                    <div class="d-flex align-items-center justify-content-between mb-4">
+                        <h2 class="text-primary fw-bolder mb-0">Experience</h2>
+                        <!-- Download resume button-->
+                        <!-- Note: Set the link href target to a PDF file within your project-->
+                        <a class="btn btn-primary px-4 py-3" href="../assets/Shantanu_Kharade.pdf" target="_blank">
+                            <div class="d-inline-block bi bi-download me-2"></div>
+                            Download Resume
+                        </a>
+                    </div>
+                    <!-- Experience Card 1-->
+                    <div class="card shadow border-0 rounded-4 mb-5">
+                        <div class="card-body p-5">
+                            <div class="row align-items-center gx-5">
+                                <div class="col text-center text-lg-start mb-4 mb-lg-0">
+                                    <div class="bg-light p-4 rounded-4">
+                                        <div class="text-primary fw-bolder mb-2">2024</div>
+                                        <div class="small fw-bolder">Python Intern</div>
+                                        <div class="small text-muted">slash-mark</div>
+                                        <div class="small text-muted">Remote</div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-8">
+                                    <div>Designed and developed real-time Python applications, including chatbots and
+                                        voice assistants, by leveraging Python libraries such as NLTK and
+                                        SpeechRecognition,
+                                        Utilized various Python libraries to create and implement interactive
+                                        applications, showcasing a strong grasp of
+                                        software development principles.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- Education Section-->
+                <section>
+                    <h2 class="text-secondary fw-bolder mb-4">Education</h2>
+                    <!-- Education Card 1-->
+                    <div class="card shadow border-0 rounded-4 mb-5">
+                        <div class="card-body p-5">
+                            <div class="row align-items-center gx-5">
+                                <div class="col text-center text-lg-start mb-4 mb-lg-0">
+                                    <div class="bg-light p-4 rounded-4">
+                                        <div class="text-secondary fw-bolder mb-2">2021 - 2025</div>
+                                        <div class="mb-2">
+                                            <div class="small fw-bolder">Savtribai Phule Pune University</div>
+                                            <div class="small text-muted">Pune, India</div>
+                                        </div>
+                                        <div class="fst-italic">
+                                            <div class="small text-muted">B.E.</div>
+                                            <div class="small text-muted">AI and Data Science</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-8">
+                                    <div>Completed Bachelor of Engineering in Artificial Intelligence and Data Science,
+                                        building strong expertise in programming, machine learning, data science, and
+                                        modern software development practices.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <div class="pb-5"></div>
+                <!-- Skills Section-->
+                <section>
+                    <!-- Skillset Card-->
+                    <div class="card shadow border-0 rounded-4 mb-5">
+                        <div class="card-body p-5">
+                            <!-- Professional skills list-->
+                            <div class="mb-5">
+                                <div class="d-flex align-items-center mb-4">
+                                    <div
+                                        class="feature bg-primary bg-gradient-primary-to-secondary text-white rounded-3 me-3">
+                                        <i class="bi bi-tools"></i>
+                                    </div>
+                                    <h3 class="fw-bolder mb-0"><span class="text-gradient d-inline">Professional
+                                            Skills</span></h3>
+                                </div>
+                                <div class="row row-cols-1 row-cols-md-3 mb-4">
+                                    <div class="col mb-4 mb-md-0">
+                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Web
+                                            Development</div>
+                                    </div>
+                                    <div class="col mb-4 mb-md-0">
+                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Frontend
+                                            Development</div>
+                                    </div>
+                                    <div class="col">
+                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Backend
+                                            Development</div>
+                                    </div>
+                                </div>
+                                <div class="row row-cols-1 row-cols-md-3">
+                                    <div class="col mb-4 mb-md-0">
+                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Database
+                                            Management</div>
+                                    </div>
+                                    <div class="col mb-4 mb-md-0">
+                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Python
+                                            Development</div>
+                                    </div>
+                                    <div class="col">
+                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Version
+                                            Control & Collaboration</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Languages list-->
+                            <div class="mb-0">
+                                <div class="d-flex align-items-center mb-4">
+                                    <div
+                                        class="feature bg-primary bg-gradient-primary-to-secondary text-white rounded-3 me-3">
+                                        <i class="bi bi-code-slash"></i>
+                                    </div>
+                                    <h3 class="fw-bolder mb-0"><span class="text-gradient d-inline">Languages</span>
+                                    </h3>
+                                </div>
+                                <div class="row row-cols-1 row-cols-md-3 mb-4">
+                                    <div class="col mb-4 mb-md-0">
+                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">HTML</div>
+                                    </div>
+                                    <div class="col mb-4 mb-md-0">
+                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">CSS</div>
+                                    </div>
+                                    <div class="col">
+                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">JavaScript
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row row-cols-1 row-cols-md-3 mb-4">
+                                    <div class="col mb-4 mb-md-0">
+                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Python</div>
+                                    </div>
+                                    <div class="col mb-4 mb-md-0">
+                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Java</div>
+                                    </div>
+                                    <div class="col">
+                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Node.js
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row row-cols-1 row-cols-md-3">
+                                    <div class="col mb-4 mb-md-0">
+                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Git</div>
+                                    </div>
+                                    <div class="col mb-4 mb-md-0">
+                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Github</div>
+                                    </div>
+                                    <div class="col">
+                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">MySQL</div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
 
     <!-- Footer-->
     <footer class="bg-white py-4 mt-auto">
