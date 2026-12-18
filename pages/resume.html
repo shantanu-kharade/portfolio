@@ -4,47 +4,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Résumé of Shantanu Kharade — Full Stack Developer & Software Engineer. Experience, technical skills, and education.">
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="../assets/facvicon/favicon.ico">
 
+    <!-- Bootstrap 5 & Icons -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
-    <title>Resume</title>
-    <style>
-        *{
-            font-family: poppins;
-        }
-        .feature {
-            width: 2.25rem;
-            height: 2.25rem;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-        }
+    <!-- Editorial Design System -->
+    <link rel="stylesheet" href="../assets/css/custom.css">
 
-        .feature i {
-            font-size: 1.25rem;
-            line-height: 1;
-        }
-    </style>
+    <title>Résumé | Shantanu Kharade</title>
 </head>
 
-<body>
+<body class="d-flex flex-column min-vh-100">
+    <!-- Skip to Content for Accessibility -->
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
     <!-- Navigation-->
-    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
+    <nav class="navbar navbar-expand-lg navbar-clean sticky-top py-3">
         <div class="container px-3 px-sm-5">
-            <a class="navbar-brand" href="../index.html"><span class="fw-bolder text-primary">Shantanu |
-                    Portfolio</span></a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            <a class="navbar-brand navbar-brand-text d-flex align-items-center gap-2" href="../index.html">
+                <span>Shantanu Kharade</span>
+            </a>
+            <button class="navbar-toggler border-0 p-1" type="button" data-bs-toggle="collapse"
                 data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
-                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="./resume.html">Resume</a></li>
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-1 pt-2 pt-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Overview</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="./resume.html">Résumé</a></li>
                     <li class="nav-item"><a class="nav-link" href="./projects.html">Projects</a></li>
                     <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
                 </ul>
@@ -52,193 +46,221 @@
         </div>
     </nav>
 
-    <!-- page content -->
-    <div class="container px-5 my-5">
-        <div class="text-center mb-5">
-            <h1 class="display-5 fw-bolder mb-0">
-                <span class="text-gradient d-inline">Resume</span>
-            </h1>
-        </div>
-        <div class="row gx-5 justify-content-center">
-            <div class="col-lg-11 col-xl-9 col-xxl-8">
-                <section>
-                    <div class="d-flex align-items-center justify-content-between mb-4">
-                        <h2 class="text-primary fw-bolder mb-0">Experience</h2>
-                        <!-- Download resume button-->
-                        <a class="btn btn-primary px-4 py-3" href="../assets/Shantanu_Kharade_Resume.pdf" target="_blank">
-                            <div class="d-inline-block bi bi-download me-2"></div>
-                            Download Resume
-                        </a>
-                    </div>
-                    <!-- Experience Card 1-->
-                    <div class="card shadow border-0 rounded-4 mb-5">
-                        <div class="card-body p-5">
-                            <div class="row align-items-center gx-5">
-                                <div class="col text-center text-lg-start mb-4 mb-lg-0">
-                                    <div class="bg-light p-4 rounded-4">
-                                        <div class="text-primary fw-bolder mb-2">2024</div>
-                                        <div class="small fw-bolder">Python Intern</div>
-                                        <div class="small text-muted">slash-mark</div>
-                                        <div class="small text-muted">Remote</div>
-                                    </div>
-                                </div>
-                                <div class="col-lg-8">
-                                    <div>Designed and developed real-time Python applications, including chatbots and
-                                        voice assistants, by leveraging Python libraries such as NLTK and
-                                        SpeechRecognition,
-                                        Utilized various Python libraries to create and implement interactive
-                                        applications, showcasing a strong grasp of
-                                        software development principles.
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-                <!-- Education Section-->
-                <section>
-                    <h2 class="text-secondary fw-bolder mb-4">Education</h2>
-                    <!-- Education Card 1-->
-                    <div class="card shadow border-0 rounded-4 mb-5">
-                        <div class="card-body p-5">
-                            <div class="row align-items-center gx-5">
-                                <div class="col text-center text-lg-start mb-4 mb-lg-0">
-                                    <div class="bg-light p-4 rounded-4">
-                                        <div class="text-secondary fw-bolder mb-2">2021 - 2025</div>
-                                        <div class="mb-2">
-                                            <div class="small fw-bolder">Savtribai Phule Pune University</div>
-                                            <div class="small text-muted">Pune, India</div>
-                                        </div>
-                                        <div class="fst-italic">
-                                            <div class="small text-muted">B.E.</div>
-                                            <div class="small text-muted">AI and Data Science</div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-lg-8">
-                                    <div>Completed Bachelor of Engineering in Artificial Intelligence and Data Science,
-                                        building strong expertise in programming, machine learning, data science, and
-                                        modern software development practices.</div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-                <div class="pb-5"></div>
-                <!-- Skills Section-->
-                <section>
-                    <!-- Skillset Card-->
-                    <div class="card shadow border-0 rounded-4 mb-5">
-                        <div class="card-body p-5">
-                            <!-- Professional skills list-->
-                            <div class="mb-5">
-                                <div class="d-flex align-items-center mb-4">
-                                    <div
-                                        class="feature bg-primary bg-gradient-primary-to-secondary text-white rounded-3 me-3">
-                                        <i class="bi bi-tools"></i>
-                                    </div>
-                                    <h3 class="fw-bolder mb-0"><span class="text-gradient d-inline">Professional
-                                            Skills</span></h3>
-                                </div>
-                                <div class="row row-cols-1 row-cols-md-3 mb-4">
-                                    <div class="col mb-4 mb-md-0">
-                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Web
-                                            Development</div>
-                                    </div>
-                                    <div class="col mb-4 mb-md-0">
-                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Frontend
-                                            Development</div>
-                                    </div>
-                                    <div class="col">
-                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Backend
-                                            Development</div>
-                                    </div>
-                                </div>
-                                <div class="row row-cols-1 row-cols-md-3">
-                                    <div class="col mb-4 mb-md-0">
-                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Database
-                                            Management</div>
-                                    </div>
-                                    <div class="col mb-4 mb-md-0">
-                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Python
-                                            Development</div>
-                                    </div>
-                                    <div class="col">
-                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Version
-                                            Control & Collaboration</div>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- Languages list-->
-                            <div class="mb-0">
-                                <div class="d-flex align-items-center mb-4">
-                                    <div
-                                        class="feature bg-primary bg-gradient-primary-to-secondary text-white rounded-3 me-3">
-                                        <i class="bi bi-code-slash"></i>
-                                    </div>
-                                    <h3 class="fw-bolder mb-0"><span class="text-gradient d-inline">Languages</span>
-                                    </h3>
-                                </div>
-                                <div class="row row-cols-1 row-cols-md-3 mb-4">
-                                    <div class="col mb-4 mb-md-0">
-                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">HTML</div>
-                                    </div>
-                                    <div class="col mb-4 mb-md-0">
-                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">CSS</div>
-                                    </div>
-                                    <div class="col">
-                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">JavaScript
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="row row-cols-1 row-cols-md-3 mb-4">
-                                    <div class="col mb-4 mb-md-0">
-                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Python</div>
-                                    </div>
-                                    <div class="col mb-4 mb-md-0">
-                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Java</div>
-                                    </div>
-                                    <div class="col">
-                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Node.js
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="row row-cols-1 row-cols-md-3">
-                                    <div class="col mb-4 mb-md-0">
-                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Git</div>
-                                    </div>
-                                    <div class="col mb-4 mb-md-0">
-                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Github</div>
-                                    </div>
-                                    <div class="col">
-                                        <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">MySQL</div>
-                                    </div>
-                                </div>
+    <!-- Main Content -->
+    <main id="main-content" class="flex-grow-1">
+        <div class="container px-3 px-sm-5 py-5">
+            <!-- Header Block -->
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 pb-4 mb-4 border-bottom">
+                <div>
+                    <h1 class="hero-title fs-2 mb-1">Résumé</h1>
+                    <p class="text-secondary mb-0">Professional experience, technical toolkit, and academic background</p>
+                </div>
+                <div class="d-flex gap-2">
+                    <a class="btn-editorial-primary"
+                       href="../assets/Shantanu_Kharade_Resume.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Download Shantanu Kharade's resume in PDF format (opens in new tab)">
+                        <i class="bi bi-download" aria-hidden="true"></i> Download PDF
+                    </a>
+                </div>
+            </div>
 
+            <div class="row gx-lg-5 justify-content-between">
+                <!-- Left/Main Column: Experience & Projects -->
+                <div class="col-lg-8">
+                    <!-- Professional Experience Section (Primary Focus) -->
+                    <section class="mb-5" aria-labelledby="experience-heading">
+                        <div class="section-kicker">Track Record</div>
+                        <h2 id="experience-heading" class="section-heading fs-4 mb-4 pb-2 border-bottom">
+                            Work Experience
+                        </h2>
+
+                        <!-- Experience Entry 1 -->
+                        <div class="timeline-block">
+                            <div class="timeline-dot" aria-hidden="true"></div>
+                            <div class="d-flex justify-content-between align-items-baseline flex-wrap gap-1 mb-1">
+                                <h3 class="timeline-title mb-0">Python Intern</h3>
+                                <span class="timeline-date">Dec 2023 – Mar 2024</span>
+                            </div>
+                            <div class="timeline-org fw-medium">
+                                slash-mark <span class="text-muted">&middot;</span> <span class="text-muted">Remote</span>
+                            </div>
+                            <div class="timeline-body">
+                                <ul class="ps-3 mb-0 d-flex flex-column gap-2">
+                                    <li>Architected and developed real-time Python applications, including interactive conversational agents and voice-assisted tools, leveraging <strong>NLTK</strong> and <strong>SpeechRecognition</strong>.</li>
+                                    <li>Built modular, cleanly encapsulated application prototypes demonstrating disciplined adherence to object-oriented software engineering principles.</li>
+                                    <li>Collaborated across agile software development lifecycles (SDLC) utilizing structured version control and code review workflows with Git.</li>
+                                </ul>
                             </div>
                         </div>
+                    </section>
+
+                    <!-- Applied Engineering Work Section -->
+                    <section class="mb-5" aria-labelledby="engineering-work-heading">
+                        <div class="section-kicker">Practical Application</div>
+                        <h2 id="engineering-work-heading" class="section-heading fs-4 mb-4 pb-2 border-bottom">
+                            Significant Engineering Implementations
+                        </h2>
+
+                        <!-- Implementation 1 -->
+                        <div class="project-row p-3 p-md-4 mb-3">
+                            <div class="d-flex justify-content-between align-items-baseline flex-wrap gap-1 mb-1">
+                                <h3 class="h5 fw-bold text-dark mb-0">Face Sketch to Image Generation Using Hybrid GAN</h3>
+                                <span class="small text-muted fw-semibold">Jan 2025 – Apr 2025</span>
+                            </div>
+                            <p class="text-secondary small mb-2">
+                                Engineered a full-stack AI web application converting human facial sketches into photorealistic images using a Hybrid Generative Adversarial Network architecture.
+                            </p>
+                            <ul class="text-secondary small ps-3 mb-3 d-flex flex-column gap-1">
+                                <li>Constructed a modular Node.js + Express.js backend with RESTful API endpoints managing sketch ingestion, Supabase data persistence, and model inference pipelines.</li>
+                                <li>Developed a responsive React.js frontend integrated with Chakra UI and Tailwind CSS for seamless upload handling and real-time inference feedback.</li>
+                            </ul>
+                            <div>
+                                <span class="tag-badge">React.js</span>
+                                <span class="tag-badge">Node.js</span>
+                                <span class="tag-badge">Express.js</span>
+                                <span class="tag-badge">PyTorch</span>
+                                <span class="tag-badge">Supabase</span>
+                            </div>
+                        </div>
+
+                        <!-- Implementation 2 -->
+                        <div class="project-row p-3 p-md-4 mb-3">
+                            <div class="d-flex justify-content-between align-items-baseline flex-wrap gap-1 mb-1">
+                                <h3 class="h5 fw-bold text-dark mb-0">Real-Time Currency Converter</h3>
+                                <span class="small text-muted fw-semibold">2025</span>
+                            </div>
+                            <p class="text-secondary small mb-2">
+                                Developed a responsive financial conversion tool leveraging live exchange-rate API consumption and asynchronous JavaScript handling.
+                            </p>
+                            <div>
+                                <span class="tag-badge">JavaScript (ES6+)</span>
+                                <span class="tag-badge">REST API</span>
+                                <span class="tag-badge">Fetch API</span>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Education Section (Supportive) -->
+                    <section class="mb-5" aria-labelledby="education-heading">
+                        <div class="section-kicker">Academic Foundation</div>
+                        <h2 id="education-heading" class="section-heading fs-4 mb-3 pb-2 border-bottom">
+                            Education
+                        </h2>
+
+                        <div class="p-3 border rounded bg-white">
+                            <div class="d-flex justify-content-between align-items-baseline flex-wrap gap-1 mb-1">
+                                <h3 class="h6 fw-bold text-dark mb-0">B.E. in Artificial Intelligence &amp; Data Science</h3>
+                                <span class="small text-muted fw-semibold">Dec 2021 – May 2025</span>
+                            </div>
+                            <div class="small text-secondary mb-2">
+                                Savitribai Phule Pune University <span class="text-muted">&middot;</span> Pune, India &middot; <span class="fw-medium text-dark">CGPA: 8.25 / 10</span>
+                            </div>
+                            <p class="text-muted small mb-0">
+                                Core coursework: Data Structures, Algorithms, Computer Programming, Artificial Intelligence, Database Management Systems, Machine Learning.
+                            </p>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Right Column: Technical Toolkit & Contacts -->
+                <div class="col-lg-4">
+                    <div class="sticky-top" style="top: 90px;">
+                        <section class="p-4 border rounded bg-white mb-4" aria-labelledby="skills-heading">
+                            <div class="section-kicker">Toolkit</div>
+                            <h2 id="skills-heading" class="h5 fw-bold text-dark mb-4 pb-2 border-bottom">
+                                Technical Skills
+                            </h2>
+
+                            <!-- Languages -->
+                            <div class="mb-3">
+                                <div class="skill-category-title">Programming Languages</div>
+                                <div class="skill-list">
+                                    <span class="skill-item">Python</span>
+                                    <span class="skill-item">JavaScript (ES6+)</span>
+                                    <span class="skill-item">SQL</span>
+                                    <span class="skill-item">Java</span>
+                                    <span class="skill-item">HTML5 / CSS3</span>
+                                </div>
+                            </div>
+
+                            <!-- Web & Frameworks -->
+                            <div class="mb-3">
+                                <div class="skill-category-title">Frameworks &amp; Libraries</div>
+                                <div class="skill-list">
+                                    <span class="skill-item">React.js</span>
+                                    <span class="skill-item">Node.js</span>
+                                    <span class="skill-item">Express.js</span>
+                                    <span class="skill-item">Bootstrap 5</span>
+                                    <span class="skill-item">Tailwind CSS</span>
+                                    <span class="skill-item">Chakra UI</span>
+                                </div>
+                            </div>
+
+                            <!-- AI & Data -->
+                            <div class="mb-3">
+                                <div class="skill-category-title">AI &amp; Machine Learning</div>
+                                <div class="skill-list">
+                                    <span class="skill-item">PyTorch</span>
+                                    <span class="skill-item">TensorFlow</span>
+                                    <span class="skill-item">NLTK</span>
+                                    <span class="skill-item">SpeechRecognition</span>
+                                </div>
+                            </div>
+
+                            <!-- Databases & Tools -->
+                            <div>
+                                <div class="skill-category-title">Databases &amp; Systems</div>
+                                <div class="skill-list">
+                                    <span class="skill-item">MySQL</span>
+                                    <span class="skill-item">Supabase</span>
+                                    <span class="skill-item">REST APIs</span>
+                                    <span class="skill-item">Git &amp; GitHub</span>
+                                    <span class="skill-item">Playwright</span>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Quick Connect Card -->
+                        <div class="p-4 border rounded bg-light">
+                            <h3 class="h6 fw-bold text-dark mb-2">Need a Full PDF or References?</h3>
+                            <p class="small text-muted mb-3">Feel free to download the full résumé or reach out directly.</p>
+                            <a class="btn-editorial-secondary w-100 mb-2 btn-editorial-sm" href="../assets/Shantanu_Kharade_Resume.pdf" target="_blank" rel="noopener noreferrer">
+                                <i class="bi bi-file-earmark-pdf me-1" aria-hidden="true"></i> Download PDF
+                            </a>
+                            <a class="btn-editorial-primary w-100 btn-editorial-sm" href="./contact.html">
+                                <i class="bi bi-envelope me-1" aria-hidden="true"></i> Get in Touch
+                            </a>
+                        </div>
                     </div>
-                </section>
+                </div>
             </div>
         </div>
-    </div>
+    </main>
 
-    <!-- Footer-->
-    <footer class="bg-white py-4 mt-auto">
+    <!-- Footer -->
+    <footer class="footer-clean mt-auto">
         <div class="container px-3 px-sm-5">
-            <div class="row align-items-center justify-content-between flex-column flex-sm-row">
+            <div class="row align-items-center justify-content-between flex-column flex-sm-row gy-3">
                 <div class="col-auto">
-                    <div class="small m-0">Copyright &copy; Shantanu Kharade 2025</div>
+                    <div class="text-muted">
+                        &copy; 2025 Shantanu Kharade. Built with clean HTML, Bootstrap &amp; CSS.
+                    </div>
                 </div>
                 <div class="col-auto">
-                    <a class="small" href="#!">Privacy</a>
-                    <span class="mx-1">&middot;</span>
-                    <a class="small" href="#!">Terms</a>
-                    <span class="mx-1">&middot;</span>
-                    <a class="small" href="./contact.html">Contact</a>
+                    <div class="d-flex gap-3">
+                        <a href="../index.html">Overview</a>
+                        <a href="./resume.html">Résumé</a>
+                        <a href="./projects.html">Projects</a>
+                        <a href="./contact.html">Contact</a>
+                    </div>
                 </div>
             </div>
         </div>
     </footer>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
+</html>

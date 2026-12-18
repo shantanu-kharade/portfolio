@@ -4,141 +4,217 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Engineering Projects by Shantanu Kharade — Full-stack web applications, applied machine learning systems, and developer tools.">
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="../assets/facvicon/favicon.ico">
 
+    <!-- Bootstrap 5 & Icons -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
-    <title>Projects</title>
-    <style>
-        * {
-            font-family: poppins;
-        }
-    </style>
+    <!-- Editorial Design System -->
+    <link rel="stylesheet" href="../assets/css/custom.css">
+
+    <title>Projects | Shantanu Kharade</title>
 </head>
 
-<body class="min-vh-100">
+<body class="d-flex flex-column min-vh-100">
+    <!-- Skip to Content for Accessibility -->
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
     <!-- Navigation-->
-    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
+    <nav class="navbar navbar-expand-lg navbar-clean sticky-top py-3">
         <div class="container px-3 px-sm-5">
-            <a class="navbar-brand" href="../index.html"><span class="fw-bolder text-primary">Shantanu |
-                    Portfolio</span></a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            <a class="navbar-brand navbar-brand-text d-flex align-items-center gap-2" href="../index.html">
+                <span>Shantanu Kharade</span>
+            </a>
+            <button class="navbar-toggler border-0 p-1" type="button" data-bs-toggle="collapse"
                 data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
-                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="./resume.html">Resume</a></li>
-                    <li class="nav-item"><a class="nav-link" href="./projects.html">Projects</a></li>
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-1 pt-2 pt-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Overview</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./resume.html">Résumé</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="./projects.html">Projects</a></li>
                     <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
                 </ul>
             </div>
         </div>
     </nav>
-    <!-- page content -->
-    <div class="container px-5 my-5">
-        <div class="text-center mb-5">
-            <h1 class="display-5 fw-bolder mb-0">
-                <span class="text-gradient d-inline">Projects</span>
-            </h1>
-            <div class="row gx-5 justify-content-center">
-                <div class="col-lg-11 col-xl-9 col-xxl-8">
-                    <section>
-                        <div class="d-flex align-items-center justify-content-between mb-4">
+
+    <!-- Main Content -->
+    <main id="main-content" class="flex-grow-1">
+        <div class="container px-3 px-sm-5 py-5">
+            <!-- Header Block -->
+            <div class="pb-4 mb-5 border-bottom">
+                <div class="section-kicker">Portfolio of Work</div>
+                <h1 class="hero-title fs-2 mb-2">Engineering Projects</h1>
+                <p class="text-secondary mb-0 max-w-600">
+                    Practical full-stack web applications, applied machine learning systems, and developer implementations built with verified architectures.
+                </p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-10 col-xl-9">
+                    <!-- Project 1: GAN -->
+                    <article class="project-row p-4 p-md-5 mb-4">
+                        <div class="d-flex justify-content-between align-items-baseline flex-wrap gap-2 mb-2">
+                            <h2 class="project-header-title h4 mb-0">Face Sketch to Image Generation Using Hybrid GAN</h2>
+                            <span class="project-period">Jan 2025 – Apr 2025</span>
                         </div>
-                        <!-- Project 1-->
-                        <div class="card shadow border-0 rounded-4 mb-5">
-                            <div class="card-body p-5">
-                                <div class="row align-items-center gx-5">
-                                    <div class="col text-center text-lg-start mb-4 mb-lg-0">
-                                        <div class="bg-light p-4 rounded-4">
-                                            <div class="text-primary fw-bolder mb-2">2025</div>
-                                            <div class="small fw-bolder">Currency Converter App</div>
-                                            <div class="small text-muted"></div>
-                                            <div class="small text-muted">
-                                                <a href="https://currency-convertor-jade-two.vercel.app/"
-                                                    target="_blank">Live</a>
-                                                <a href="https://github.com/shantanu-kharade/CurrencyConvertor"
-                                                    target="_blank">Github</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-lg-8">
-                                        <div>Developed a currency converter web application that allows users to convert
-                                            between multiple currencies in real-time.
+                        <p class="text-secondary mb-3">
+                            Engineered a full-stack AI web application converting human facial sketches into realistic photographic representations using a Hybrid Generative Adversarial Network architecture.
+                        </p>
+                        <div class="mb-3">
+                            <div class="small fw-bold text-dark mb-1">Key Contributions &amp; Implementation Details:</div>
+                            <ul class="text-secondary small ps-3 mb-0 d-flex flex-column gap-2">
+                                <li>Designed and deployed a Node.js + Express.js backend exposing RESTful APIs to handle sketch uploads, model inference routing, and user data persistence via Supabase.</li>
+                                <li>Constructed a modular frontend using React.js, Chakra UI, and Tailwind CSS, providing responsive layout scaling and dynamic inference state indicators.</li>
+                                <li>Integrated model serving pipelines coordinating TensorFlow and PyTorch model architectures for image synthesis.</li>
+                                <li>Implemented smooth visual transitions with Framer Motion to provide real-time visual progress during processing.</li>
+                            </ul>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 pt-2 border-top">
+                            <div>
+                                <span class="tag-badge">React.js</span>
+                                <span class="tag-badge">Node.js</span>
+                                <span class="tag-badge">Express.js</span>
+                                <span class="tag-badge">PyTorch</span>
+                                <span class="tag-badge">Supabase</span>
+                                <span class="tag-badge">Tailwind CSS</span>
+                            </div>
+                            <a class="btn-editorial-secondary btn-editorial-sm" href="https://github.com/shantanu-kharade" target="_blank" rel="noopener noreferrer">
+                                <i class="bi bi-github me-1" aria-hidden="true"></i> View on GitHub
+                            </a>
+                        </div>
+                    </article>
 
-                                            Integrated ExchangeRate API to fetch up-to-date conversion rates using
-                                            asynchronous JavaScript functions.
-
-                                            Implemented modern ES6 features (arrow functions, template literals, fetch
-                                            API) for cleaner and modular code.
-
-                                            Designed a responsive and intuitive user interface to ensure smooth
-                                            interaction across mobile and desktop platforms.
-                                        </div>
-                                    </div>
-                                </div>
+                    <!-- Project 2: Currency Converter -->
+                    <article class="project-row p-4 p-md-5 mb-4">
+                        <div class="d-flex justify-content-between align-items-baseline flex-wrap gap-2 mb-2">
+                            <h2 class="project-header-title h4 mb-0">Currency Converter Web Application</h2>
+                            <span class="project-period">2025</span>
+                        </div>
+                        <p class="text-secondary mb-3">
+                            A production web application allowing real-time currency conversion across global foreign exchanges with clean asynchronous state handling.
+                        </p>
+                        <div class="mb-3">
+                            <div class="small fw-bold text-dark mb-1">Key Contributions &amp; Implementation Details:</div>
+                            <ul class="text-secondary small ps-3 mb-0 d-flex flex-column gap-2">
+                                <li>Integrated the ExchangeRate REST API to fetch up-to-date conversion rates dynamically using native JavaScript asynchronous fetch routines.</li>
+                                <li>Implemented clean modern ES6 architecture (modular functions, arrow expressions, and template literals) for maintainable code separation.</li>
+                                <li>Designed an accessible, mobile-first interface ensuring smooth interaction and touch targets across all device viewports.</li>
+                            </ul>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 pt-2 border-top">
+                            <div>
+                                <span class="tag-badge">JavaScript (ES6+)</span>
+                                <span class="tag-badge">REST API</span>
+                                <span class="tag-badge">Fetch API</span>
+                                <span class="tag-badge">Responsive UI</span>
+                            </div>
+                            <div class="d-flex gap-2">
+                                <a class="btn-editorial-primary btn-editorial-sm" href="https://currency-convertor-jade-two.vercel.app/" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-box-arrow-up-right me-1" aria-hidden="true"></i> Live Demo
+                                </a>
+                                <a class="btn-editorial-secondary btn-editorial-sm" href="https://github.com/shantanu-kharade/CurrencyConvertor" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-github me-1" aria-hidden="true"></i> Source Code
+                                </a>
                             </div>
                         </div>
+                    </article>
 
-                        <!-- Project 2 -->
-                        <div class="card shadow border-0 rounded-4 mb-5">
-                            <div class="card-body p-5">
-                                <div class="row align-items-center gx-5">
-                                    <div class="col text-center text-lg-start mb-4 mb-lg-0">
-                                        <div class="bg-light p-4 rounded-4">
-                                            <div class="text-primary fw-bolder mb-2">2025</div>
-                                            <div class="small fw-bolder">Weather App</div>
-                                            <div class="small text-muted"></div>
-                                            <div class="small text-muted">
-                                                <a href="weather-app-woad-ten-58.vercel.app"
-                                                    target="_blank">Live</a>
-                                                <a href="https://github.com/shantanu-kharade/weatherApp"
-                                                    target="_blank">Github</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-lg-8">
-                                        <div>Built a real-time weather forecasting web application using the
-                                            OpenWeatherMap REST API to fetch live weather data.
-
-                                            Implemented async/await functions for smooth asynchronous API handling and
-                                            optimized data rendering.
-
-                                            Displayed dynamic weather details such as temperature, humidity, wind speed,
-                                            and pressure in a clean responsive layout.
-
-                                            Enhanced user experience by adding features like city-based search and
-                                            real-time error handling for invalid inputs.
-                                        </div>
-                                    </div>
-                                </div>
+                    <!-- Project 3: Weather App -->
+                    <article class="project-row p-4 p-md-5 mb-4">
+                        <div class="d-flex justify-content-between align-items-baseline flex-wrap gap-2 mb-2">
+                            <h2 class="project-header-title h4 mb-0">Weather Forecast Application</h2>
+                            <span class="project-period">2025</span>
+                        </div>
+                        <p class="text-secondary mb-3">
+                            A responsive weather application leveraging the OpenWeatherMap REST API to display real-time global weather observations and meteorological metrics.
+                        </p>
+                        <div class="mb-3">
+                            <div class="small fw-bold text-dark mb-1">Key Contributions &amp; Implementation Details:</div>
+                            <ul class="text-secondary small ps-3 mb-0 d-flex flex-column gap-2">
+                                <li>Implemented async/await promises for resilient asynchronous data retrieval and fluid DOM updates.</li>
+                                <li>Structured atmospheric data presentation including real-time temperature, humidity, wind velocity, and air pressure in an uncluttered card layout.</li>
+                                <li>Added robust client-side query validation and defensive error handling to gracefully handle invalid city search queries without UI crashes.</li>
+                            </ul>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 pt-2 border-top">
+                            <div>
+                                <span class="tag-badge">OpenWeatherMap API</span>
+                                <span class="tag-badge">REST API</span>
+                                <span class="tag-badge">Async / Await</span>
+                                <span class="tag-badge">Error Handling</span>
+                            </div>
+                            <div class="d-flex gap-2">
+                                <a class="btn-editorial-primary btn-editorial-sm" href="https://weather-app-woad-ten-58.vercel.app/" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-box-arrow-up-right me-1" aria-hidden="true"></i> Live Demo
+                                </a>
+                                <a class="btn-editorial-secondary btn-editorial-sm" href="https://github.com/shantanu-kharade/weatherApp" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-github me-1" aria-hidden="true"></i> Source Code
+                                </a>
                             </div>
                         </div>
-                    </section>
+                    </article>
+
+                    <!-- Additional Engineering Implementations -->
+                    <article class="project-row p-4 p-md-5 mb-4">
+                        <div class="d-flex justify-content-between align-items-baseline flex-wrap gap-2 mb-2">
+                            <h2 class="project-header-title h4 mb-0">Frontend Architecture Replicas &amp; Interactive Applications</h2>
+                            <span class="project-period">Repository Projects</span>
+                        </div>
+                        <p class="text-secondary mb-3">
+                            Interactive game development and interface replicas built to master core DOM manipulation, layout faithfulness, and browser performance.
+                        </p>
+                        <ul class="text-secondary small ps-3 mb-3 d-flex flex-column gap-2">
+                            <li><strong>Amazon Webpage Replica:</strong> High-fidelity frontend recreation focusing on complex grid/flexbox layouts, responsive navbar breakpoints, and visual accuracy.</li>
+                            <li><strong>Interactive Web Games (Tic-Tac-Toe, Rock-Paper-Scissors):</strong> Event-driven JavaScript implementations applying strict game state validation, modular functions, and responsive controls.</li>
+                        </ul>
+                        <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 pt-2 border-top">
+                            <div>
+                                <span class="tag-badge">HTML5</span>
+                                <span class="tag-badge">CSS3</span>
+                                <span class="tag-badge">JavaScript</span>
+                                <span class="tag-badge">DOM Manipulation</span>
+                            </div>
+                            <a class="btn-editorial-secondary btn-editorial-sm" href="https://github.com/shantanu-kharade" target="_blank" rel="noopener noreferrer">
+                                <i class="bi bi-github me-1" aria-hidden="true"></i> View Repositories
+                            </a>
+                        </div>
+                    </article>
                 </div>
             </div>
-            <!-- Footer-->
-            <footer class="bg-white py-4 mt-auto ">
-                <div class="container px-3 px-sm-5">
-                    <div class="row align-items-center justify-content-between flex-column flex-sm-row">
-                        <div class="col-auto">
-                            <div class="small m-0">Copyright &copy; Shantanu Kharade 2025</div>
-                        </div>
-                        <div class="col-auto">
-                            <a class="small" href="#!">Privacy</a>
-                            <span class="mx-1">&middot;</span>
-                            <a class="small" href="#!">Terms</a>
-                            <span class="mx-1">&middot;</span>
-                            <a class="small" href="./contact.html">Contact</a>
-                        </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-clean mt-auto">
+        <div class="container px-3 px-sm-5">
+            <div class="row align-items-center justify-content-between flex-column flex-sm-row gy-3">
+                <div class="col-auto">
+                    <div class="text-muted">
+                        &copy; 2025 Shantanu Kharade. Built with clean HTML, Bootstrap &amp; CSS.
                     </div>
                 </div>
-            </footer>
+                <div class="col-auto">
+                    <div class="d-flex gap-3">
+                        <a href="../index.html">Overview</a>
+                        <a href="./resume.html">Résumé</a>
+                        <a href="./projects.html">Projects</a>
+                        <a href="./contact.html">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
 
-            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
+</html>

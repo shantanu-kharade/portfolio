@@ -4,133 +4,270 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Shantanu Kharade — Full Stack Developer specializing in responsive web applications, REST APIs, and applied AI systems.">
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="./assets/facvicon/favicon.ico">
+
+    <!-- Bootstrap 5 & Icons -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap">
-    <title>Portfolio</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
+    <!-- Editorial Design System -->
+    <link rel="stylesheet" href="./assets/css/custom.css">
 
-    <style>
-        *{
-            font-family: poppins;
-        }
-        html,
-        body {
-            overflow-x: hidden;
-        }
-
-        .profile {
-            max-width: 100%;
-        }
-
-        .profile-img {
-            max-width: 100%;
-            height: auto;
-            display: block;
-        }
-    </style>
+    <title>Shantanu Kharade | Full Stack Developer</title>
 </head>
 
-<body class="min-vh-100">
+<body class="d-flex flex-column min-vh-100">
+    <!-- Skip to Content for Accessibility -->
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
     <!-- Navigation-->
-    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
+    <nav class="navbar navbar-expand-lg navbar-clean sticky-top py-3">
         <div class="container px-3 px-sm-5">
-            <a class="navbar-brand" href="index.html"><span class="fw-bolder text-primary">Shantanu |
-                    Portfolio</span></a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            <a class="navbar-brand navbar-brand-text d-flex align-items-center gap-2" href="index.html">
+                <span>Shantanu Kharade</span>
+            </a>
+            <button class="navbar-toggler border-0 p-1" type="button" data-bs-toggle="collapse"
                 data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="./pages/resume.html">Resume</a></li>
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-1 pt-2 pt-lg-0">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Overview</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./pages/resume.html">Résumé</a></li>
                     <li class="nav-item"><a class="nav-link" href="./pages/projects.html">Projects</a></li>
                     <li class="nav-item"><a class="nav-link" href="./pages/contact.html">Contact</a></li>
                 </ul>
             </div>
         </div>
     </nav>
-    <!-- Header-->
-    <header class="py-5">
-        <div class="container px-3 px-sm-5 pb-5">
-            <div class="row gx-5 align-items-center">
-                <div class="col-xxl-5">
-                    <!-- Header text content-->
-                    <div class="text-center text-xxl-start">
-                        <div class="badge bg-gradient-primary-to-secondary text-white mb-4">
-                            <div class="text-uppercase">Design &middot; Development &middot; Marketing</div>
+
+    <!-- Main Content Landmark -->
+    <main id="main-content" class="flex-grow-1">
+        <!-- Hero Section -->
+        <section class="py-5">
+            <div class="container px-3 px-sm-5 py-lg-4">
+                <div class="row gx-5 align-items-center gy-5">
+                    <div class="col-lg-7">
+                        <div class="hero-role">Full Stack &amp; Software Developer</div>
+                        <h1 class="hero-title">
+                            Engineering resilient web applications and practical AI systems.
+                        </h1>
+                        <p class="hero-lead">
+                            I am Shantanu Kharade. I build reliable end-to-end software solutions—from responsive client interfaces in React and JavaScript to scalable REST backends and machine learning workflows in Node.js and Python.
+                        </p>
+                        <div class="d-flex flex-wrap gap-3 mb-4">
+                            <a class="btn-editorial-primary" href="./pages/projects.html">
+                                View Projects <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                            </a>
+                            <a class="btn-editorial-secondary" href="./pages/resume.html">
+                                View Résumé
+                            </a>
+                            <a class="btn-editorial-secondary" href="./pages/contact.html">
+                                Contact
+                            </a>
                         </div>
-                        <div class="fs-3 fw-light text-muted">Designing, developing, and delivering products users love
-                            <span class="text-danger align-middle" aria-hidden="true"><svg
-                                    xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 16 16"
-                                    fill="currentColor" style="vertical-align: -0.125em;">
-                                    <path
-                                        d="M8 2.748l-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.808 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.55 6.286-6.357.955-1.886.837-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01L8 2.748z" />
-                                </svg></span></div>
-                        <h1 class="display-3 fw-bolder mb-5"><span class="text-gradient d-inline">Build, launch, and
-                                grow fast</span></h1>
-                        <div class="d-grid gap-3 d-sm-flex justify-content-sm-center justify-content-xxl-start mb-3">
-                            <a class="btn btn-primary btn-lg px-5 py-3 me-sm-3 fs-6 fw-bolder"
-                                href="./pages/resume.html">Resume</a>
-                            <a class="btn btn-outline-dark btn-lg px-5 py-3 fs-6 fw-bolder"
-                                href="./pages/projects.html">Projects</a>
+                        <div class="d-flex align-items-center gap-2 pt-2">
+                            <span class="small text-muted me-2">Connect:</span>
+                            <a class="social-link-editorial" href="https://www.linkedin.com/in/shantanu-kharade"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="LinkedIn profile of Shantanu Kharade (opens in new tab)">
+                                <i class="bi bi-linkedin" aria-hidden="true"></i>
+                            </a>
+                            <a class="social-link-editorial" href="https://github.com/shantanu-kharade"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="GitHub profile of Shantanu Kharade (opens in new tab)">
+                                <i class="bi bi-github" aria-hidden="true"></i>
+                            </a>
                         </div>
                     </div>
-                </div>
-                <div class="col-xxl-7">
-                    <!-- Header profile picture-->
-                    <div class="d-flex justify-content-center mt-5 mt-xxl-0">
-                        <div class="profile bg-gradient-primary-to-secondary">
-                            <img class="profile-img img-fluid" src="./assets/header.jpg" alt="..." />
+                    <div class="col-lg-5">
+                        <div class="p-4 border rounded bg-white" style="box-shadow: var(--shadow-card);">
+                            <div class="section-kicker mb-1">Professional Profile</div>
+                            <div class="h5 fw-bold text-dark mb-1">Shantanu Kharade</div>
+                            <div class="small text-muted mb-3">
+                                <i class="bi bi-geo-alt me-1" aria-hidden="true"></i>Pune, India &middot; Open to Opportunities
+                            </div>
+                            
+                            <div class="small text-muted text-uppercase fw-semibold mb-1" style="font-size: 0.725rem; letter-spacing: 0.05em;">Specialization</div>
+                            <div class="small text-dark fw-medium mb-3">
+                                Full-Stack Web Development, Applied AI &amp; Python Systems
+                            </div>
+                            
+                            <div class="small text-muted text-uppercase fw-semibold mb-1" style="font-size: 0.725rem; letter-spacing: 0.05em;">Core Stack</div>
+                            <div class="mb-3">
+                                <span class="tag-badge">Python</span>
+                                <span class="tag-badge">JavaScript (ES6+)</span>
+                                <span class="tag-badge">React.js</span>
+                                <span class="tag-badge">Node.js</span>
+                                <span class="tag-badge">REST APIs</span>
+                                <span class="tag-badge">MySQL</span>
+                            </div>
+
+                            <div class="small text-muted text-uppercase fw-semibold mb-1" style="font-size: 0.725rem; letter-spacing: 0.05em;">Background</div>
+                            <div class="small text-secondary">
+                                Engineering background with professional internship experience at <strong>slash-mark</strong>, hands-on GAN model serving, and full-stack web architectures.
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </header>
-    <!-- About Section-->
-    <section class="bg-light py-5">
-        <div class="container px-3 px-sm-5">
-            <div class="row gx-5 justify-content-center">
-                <div class="col-xxl-8">
-                    <div class="text-center my-5">
-                        <h2 class="display-5 fw-bolder"><span class="text-gradient d-inline">About Me</span></h2>
-                        <p class="lead fw-light mb-4">I’m Shantanu Kharade, turning ideas into powerful digital
-                            solutions that help businesses grow with technology.</p>
-                        <p class="text-muted">Full Stack Developer with hands-on experience in web applications, AI
-                            projects, and modern frameworks, passionate about building innovative, user-focused, and
-                            scalable digital solutions</p>
-                        <div class="d-flex justify-content-center fs-2 gap-4">
-                            <a class="text-gradient" href="https://www.linkedin.com/in/shantanu-kharade"
-                                target="_blank"><i class="bi bi-linkedin"></i></a>
-                            <a class="text-gradient" href="https://github.com/shantanu-kharade" target="_blank"><i
-                                    class="bi bi-github"></i></a>
+        </section>
+
+        <!-- Technical Focus Areas -->
+        <section class="py-5 bg-light border-top border-bottom">
+            <div class="container px-3 px-sm-5">
+                <div class="row mb-4">
+                    <div class="col-lg-8">
+                        <div class="section-kicker">Core Competencies</div>
+                        <h2 class="section-heading">Engineering Discipline &amp; Capabilities</h2>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="p-4 bg-white border rounded h-100">
+                            <div class="fw-bold text-dark mb-2 fs-5">
+                                <i class="bi bi-layers text-primary me-2" aria-hidden="true"></i>Full Stack Web
+                            </div>
+                            <p class="text-secondary small mb-3">
+                                Developing modular, accessible web architectures using React.js, Node.js, Express, and modern JavaScript (ES6+), backed by relational databases and RESTful API design.
+                            </p>
+                            <div>
+                                <span class="tag-badge">React.js</span>
+                                <span class="tag-badge">Node.js</span>
+                                <span class="tag-badge">Express.js</span>
+                                <span class="tag-badge">REST APIs</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="p-4 bg-white border rounded h-100">
+                            <div class="fw-bold text-dark mb-2 fs-5">
+                                <i class="bi bi-cpu text-primary me-2" aria-hidden="true"></i>Applied AI &amp; Python
+                            </div>
+                            <p class="text-secondary small mb-3">
+                                Building real-time intelligence workflows including Generative Adversarial Networks (GANs), conversational assistants, and NLP pipelines using Python, NLTK, and ML frameworks.
+                            </p>
+                            <div>
+                                <span class="tag-badge">Python</span>
+                                <span class="tag-badge">PyTorch</span>
+                                <span class="tag-badge">NLTK</span>
+                                <span class="tag-badge">GANs</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="p-4 bg-white border rounded h-100">
+                            <div class="fw-bold text-dark mb-2 fs-5">
+                                <i class="bi bi-shield-check text-primary me-2" aria-hidden="true"></i>Data &amp; Quality
+                            </div>
+                            <p class="text-secondary small mb-3">
+                                Database architecture, schema management with MySQL and Supabase, structured version control workflows with Git, and robust browser automated testing with Playwright.
+                            </p>
+                            <div>
+                                <span class="tag-badge">MySQL</span>
+                                <span class="tag-badge">Supabase</span>
+                                <span class="tag-badge">Git</span>
+                                <span class="tag-badge">Playwright</span>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
-    <!-- Footer-->
-    <footer class="bg-white py-4 mt-auto">
+        </section>
+
+        <!-- Featured Projects Preview -->
+        <section class="py-5">
+            <div class="container px-3 px-sm-5">
+                <div class="d-flex justify-content-between align-items-end mb-4 flex-wrap gap-2">
+                    <div>
+                        <div class="section-kicker">Selected Work</div>
+                        <h2 class="section-heading mb-0">Featured Engineering Projects</h2>
+                    </div>
+                    <div>
+                        <a class="inline-link" href="./pages/projects.html">All Projects <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+
+                <!-- Featured Project 1: GAN -->
+                <div class="project-row">
+                    <div class="d-flex justify-content-between align-items-baseline flex-wrap gap-2 mb-2">
+                        <h3 class="project-header-title mb-0">Face Sketch to Image Generation Using Hybrid GAN</h3>
+                        <span class="project-period">Jan 2025 – Apr 2025</span>
+                    </div>
+                    <p class="text-secondary mb-3">
+                        Engineered a full-stack AI web application converting human facial sketches into realistic photographic representations. Designed a Node.js + Express backend with Supabase for data handling, connected to model inference pipelines, and paired with an interactive frontend.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+                        <div>
+                            <span class="tag-badge">React.js</span>
+                            <span class="tag-badge">Node.js</span>
+                            <span class="tag-badge">Express.js</span>
+                            <span class="tag-badge">PyTorch</span>
+                            <span class="tag-badge">Supabase</span>
+                            <span class="tag-badge">Tailwind CSS</span>
+                        </div>
+                        <a class="btn-editorial-secondary btn-editorial-sm" href="./pages/projects.html">
+                            Learn More <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Featured Project 2: Currency Converter -->
+                <div class="project-row">
+                    <div class="d-flex justify-content-between align-items-baseline flex-wrap gap-2 mb-2">
+                        <h3 class="project-header-title mb-0">Real-Time Currency Converter</h3>
+                        <span class="project-period">2025</span>
+                    </div>
+                    <p class="text-secondary mb-3">
+                        Production web application executing instantaneous multi-currency conversions using live ExchangeRate REST API integration and modern asynchronous JavaScript architecture.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+                        <div>
+                            <span class="tag-badge">JavaScript (ES6+)</span>
+                            <span class="tag-badge">REST API</span>
+                            <span class="tag-badge">Async / Await</span>
+                            <span class="tag-badge">Responsive UI</span>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <a class="btn-editorial-primary btn-editorial-sm" href="https://currency-convertor-jade-two.vercel.app/" target="_blank" rel="noopener noreferrer">
+                                Live Demo <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i>
+                            </a>
+                            <a class="btn-editorial-secondary btn-editorial-sm" href="https://github.com/shantanu-kharade/CurrencyConvertor" target="_blank" rel="noopener noreferrer">
+                                Source Code <i class="bi bi-github ms-1" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-clean mt-auto">
         <div class="container px-3 px-sm-5">
-            <div class="row align-items-center justify-content-between flex-column flex-sm-row">
+            <div class="row align-items-center justify-content-between flex-column flex-sm-row gy-3">
                 <div class="col-auto">
-                    <div class="small m-0">Copyright &copy; Shantanu Kharade 2025</div>
+                    <div class="text-muted">
+                        &copy; 2025 Shantanu Kharade. Built with clean HTML, Bootstrap &amp; CSS.
+                    </div>
                 </div>
                 <div class="col-auto">
-                    <a class="small" href="#!">Privacy</a>
-                    <span class="mx-1">&middot;</span>
-                    <a class="small" href="#!">Terms</a>
-                    <span class="mx-1">&middot;</span>
-                    <a class="small" href="./pages/contact.html">Contact</a>
+                    <div class="d-flex gap-3">
+                        <a href="index.html">Overview</a>
+                        <a href="./pages/resume.html">Résumé</a>
+                        <a href="./pages/projects.html">Projects</a>
+                        <a href="./pages/contact.html">Contact</a>
+                    </div>
                 </div>
             </div>
         </div>
     </footer>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 

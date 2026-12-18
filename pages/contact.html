@@ -4,140 +4,203 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Shantanu Kharade — Full Stack Developer & Software Engineer. Open for technical roles, collaborations, and discussions.">
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="../assets/facvicon/favicon.ico">
+
+    <!-- Bootstrap 5 & Icons -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap">
-    <style>
-        *{
-            font-family: poppins;
-        }
-        .feature {
-            width: 2.25rem;
-            height: 2.25rem;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-        }
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
 
-        .feature i {
-            font-size: 1.25rem;
-            line-height: 1;
-        }
-    </style>
-    <title>Contact</title>
+    <!-- Editorial Design System -->
+    <link rel="stylesheet" href="../assets/css/custom.css">
+
+    <title>Contact | Shantanu Kharade</title>
 </head>
 
-<body class="min-vh-100">
+<body class="d-flex flex-column min-vh-100">
+    <!-- Skip to Content for Accessibility -->
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
     <!-- Navigation-->
-    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
+    <nav class="navbar navbar-expand-lg navbar-clean sticky-top py-3">
         <div class="container px-3 px-sm-5">
-            <a class="navbar-brand" href="../index.html"><span class="fw-bolder text-primary">Shantanu |
-                    Portfolio</span></a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            <a class="navbar-brand navbar-brand-text d-flex align-items-center gap-2" href="../index.html">
+                <span>Shantanu Kharade</span>
+            </a>
+            <button class="navbar-toggler border-0 p-1" type="button" data-bs-toggle="collapse"
                 data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
-                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="./resume.html">Resume</a></li>
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-1 pt-2 pt-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Overview</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./resume.html">Résumé</a></li>
                     <li class="nav-item"><a class="nav-link" href="./projects.html">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="./contact.html">Contact</a></li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <!-- page content -->
-    <section class="py-5">
-        <div class="container px-5">
-            <!-- Contact form-->
-            <div class="bg-light rounded-4 py-5 px-4 px-md-5">
-                <div class="text-center mb-5">
-                    <div
-                        class="feature d-inline-flex align-items-center justify-content-center bg-primary bg-gradient-primary-to-secondary text-white rounded-3 mb-3">
-                        <i class="bi bi-envelope"></i>
+    <!-- Main Content -->
+    <main id="main-content" class="flex-grow-1">
+        <div class="container px-3 px-sm-5 py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 col-xl-7">
+                    <!-- Header -->
+                    <div class="pb-3 mb-4 border-bottom text-center">
+                        <div class="section-kicker">Communication</div>
+                        <h1 class="hero-title fs-2 mb-2">Get in Touch</h1>
+                        <p class="text-secondary mb-0">
+                            Available for engineering discussions, technical opportunities, or collaboration inquiries.
+                        </p>
                     </div>
-                    <h1 class="fw-bolder">Get in touch</h1>
-                    <p class="lead fw-normal text-muted mb-0">Let's work together!</p>
-                </div>
-                <div class="row gx-5 justify-content-center">
-                    <div class="col-lg-8 col-xl-6">
-                        <form id="contactForm" data-sb-form-api-token="API_TOKEN">
-                            <!-- Name input-->
-                            <div class="form-floating mb-3">
-                                <input class="form-control" id="name" type="text" placeholder="Enter your name..."
-                                    data-sb-validations="required" />
-                                <label for="name">Full name</label>
-                                <div class="invalid-feedback" data-sb-feedback="name:required">A name is required.</div>
+
+                    <!-- Direct Contact Bar -->
+                    <div class="p-3 border rounded bg-light mb-4">
+                        <div class="row g-2 align-items-center text-center text-sm-start">
+                            <div class="col-sm-6">
+                                <div class="small text-muted">Direct Email:</div>
+                                <a class="fw-semibold inline-link text-break" href="mailto:shantanu.kharade27@gmail.com">
+                                    shantanu.kharade27@gmail.com
+                                </a>
                             </div>
-                            <!-- Email address input-->
-                            <div class="form-floating mb-3">
-                                <input class="form-control" id="email" type="email" placeholder="name@example.com"
-                                    data-sb-validations="required,email" />
-                                <label for="email">Email address</label>
-                                <div class="invalid-feedback" data-sb-feedback="email:required">An email is required.
+                            <div class="col-sm-6 text-sm-end">
+                                <div class="small text-muted mb-1">Professional Profiles:</div>
+                                <div class="d-inline-flex gap-2">
+                                    <a class="social-link-editorial" href="https://www.linkedin.com/in/shantanu-kharade"
+                                       target="_blank" rel="noopener noreferrer"
+                                       aria-label="LinkedIn profile of Shantanu Kharade (opens in new tab)">
+                                        <i class="bi bi-linkedin" aria-hidden="true"></i>
+                                    </a>
+                                    <a class="social-link-editorial" href="https://github.com/shantanu-kharade"
+                                       target="_blank" rel="noopener noreferrer"
+                                       aria-label="GitHub profile of Shantanu Kharade (opens in new tab)">
+                                        <i class="bi bi-github" aria-hidden="true"></i>
+                                    </a>
                                 </div>
-                                <div class="invalid-feedback" data-sb-feedback="email:email">Email is not valid.</div>
                             </div>
-                            <!-- Phone number input-->
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Card -->
+                    <div class="p-4 p-md-5 border rounded bg-white">
+                        <h2 class="h5 fw-bold text-dark mb-3">Send a Direct Message</h2>
+
+                        <!-- Screen Reader Live Announcement -->
+                        <div id="formStatus" aria-live="polite" class="mb-3"></div>
+
+                        <form id="contactForm" novalidate>
+                            <!-- Name -->
                             <div class="form-floating mb-3">
-                                <input class="form-control" id="phone" type="tel" placeholder="(123) 456-7890"
-                                    data-sb-validations="required" />
-                                <label for="phone">Phone number</label>
-                                <div class="invalid-feedback" data-sb-feedback="phone:required">A phone number is
-                                    required.</div>
+                                <input class="form-control" id="name" type="text" placeholder="Your Name" required />
+                                <label for="name">Your Name</label>
+                                <div class="invalid-feedback">Please enter your name.</div>
                             </div>
-                            <!-- Message input-->
+
+                            <!-- Email -->
                             <div class="form-floating mb-3">
-                                <textarea class="form-control" id="message" type="text"
-                                    placeholder="Enter your message here..." style="height: 10rem"
-                                    data-sb-validations="required"></textarea>
+                                <input class="form-control" id="email" type="email" placeholder="name@example.com" required />
+                                <label for="email">Email Address</label>
+                                <div class="invalid-feedback">Please enter a valid email address.</div>
+                            </div>
+
+                            <!-- Subject / Phone -->
+                            <div class="form-floating mb-3">
+                                <input class="form-control" id="subject" type="text" placeholder="Subject or Organization" />
+                                <label for="subject">Subject / Organization (Optional)</label>
+                            </div>
+
+                            <!-- Message -->
+                            <div class="form-floating mb-4">
+                                <textarea class="form-control" id="message" placeholder="Message content" style="height: 8.5rem" required></textarea>
                                 <label for="message">Message</label>
-                                <div class="invalid-feedback" data-sb-feedback="message:required">A message is required.
-                                </div>
-                            </div>
-                            <!-- 
-                            <div class="d-none" id="submitSuccessMessage">
-                                <div class="text-center mb-3">
-                                    <div class="fw-bolder">Form submission successful!</div>
-                                    To activate this form, sign up at
-                                    <br />
-                                    <a href="https://startbootstrap.com/solution/contact-forms">https://startbootstrap.com/solution/contact-forms</a>
-                                </div>
-                            </div> -->
-
-                            <div class="d-none" id="submitErrorMessage">
-                                <div class="text-center text-danger mb-3">Error sending message!</div>
+                                <div class="invalid-feedback">Please provide a message.</div>
                             </div>
 
-                            <div class="d-grid"><button class="btn btn-primary btn-lg disabled" id="submitButton"
-                                    type="submit">Submit</button></div>
+                            <!-- Submit -->
+                            <button class="btn-editorial-primary w-100 py-3" id="submitButton" type="submit">
+                                <i class="bi bi-send me-1" aria-hidden="true"></i> Send Message
+                            </button>
                         </form>
                     </div>
                 </div>
             </div>
         </div>
-    </section>
+    </main>
 
-    <!-- Footer-->
-    <footer class="bg-white py-4 mt-auto">
+    <!-- Footer -->
+    <footer class="footer-clean mt-auto">
         <div class="container px-3 px-sm-5">
-            <div class="row align-items-center justify-content-between flex-column flex-sm-row">
+            <div class="row align-items-center justify-content-between flex-column flex-sm-row gy-3">
                 <div class="col-auto">
-                    <div class="small m-0">Copyright &copy; Shantanu Kharade 2025</div>
+                    <div class="text-muted">
+                        &copy; 2025 Shantanu Kharade. Built with clean HTML, Bootstrap &amp; CSS.
+                    </div>
                 </div>
                 <div class="col-auto">
-                    <a class="small" href="#!">Privacy</a>
-                    <span class="mx-1">&middot;</span>
-                    <a class="small" href="#!">Terms</a>
-                    <span class="mx-1">&middot;</span>
-                    <a class="small" href="./contact.html">Contact</a>
+                    <div class="d-flex gap-3">
+                        <a href="../index.html">Overview</a>
+                        <a href="./resume.html">Résumé</a>
+                        <a href="./projects.html">Projects</a>
+                        <a href="./contact.html">Contact</a>
+                    </div>
                 </div>
             </div>
         </div>
     </footer>
+
+    <!-- Form Handler -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const form = document.getElementById('contactForm');
+            const statusDiv = document.getElementById('formStatus');
+
+            if (!form) return;
+
+            form.addEventListener('submit', function (event) {
+                event.preventDefault();
+                event.stopPropagation();
+
+                if (!form.checkValidity()) {
+                    form.classList.add('was-validated');
+                    statusDiv.innerHTML = '<div class="alert alert-danger py-2 small" role="alert"><i class="bi bi-exclamation-circle me-1"></i> Please complete all required fields accurately.</div>';
+                    return;
+                }
+
+                form.classList.add('was-validated');
+                const name = document.getElementById('name').value;
+                const email = document.getElementById('email').value;
+                const subject = document.getElementById('subject').value || 'Portfolio Inquiry';
+                const message = document.getElementById('message').value;
+
+                statusDiv.innerHTML = `
+                    <div class="alert alert-success py-3" role="status">
+                        <div class="fw-bold mb-1"><i class="bi bi-check-circle-fill me-1"></i> Message Prepared, ${escapeHTML(name)}!</div>
+                        <p class="small mb-2">You can deliver this directly via your email client or copy the text below:</p>
+                        <a href="mailto:shantanu.kharade27@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message + '\n\nFrom: ' + name + ' (' + email + ')')}" 
+                           class="btn-editorial-primary btn-editorial-sm">
+                           <i class="bi bi-envelope-open me-1"></i> Send via Email Client
+                        </a>
+                    </div>
+                `;
+
+                form.reset();
+                form.classList.remove('was-validated');
+            });
+
+            function escapeHTML(str) {
+                return str.replace(/[&<>'"]/g, 
+                    tag => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[tag] || tag)
+                );
+            }
+        });
+    </script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
+</html>

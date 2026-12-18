@@ -1,2 +1,6 @@
 .vscode/
 task.txt
+node_modules/
+test-results/
+playwright-report/
+tests/screenshots/
